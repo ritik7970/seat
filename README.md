@@ -115,6 +115,10 @@ git push -u origin main
 (Create an empty repo on GitHub first, or use
 `gh repo create seatdrop --public --source=. --push` if you have the GitHub CLI.)
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ## Environment compatibility (no-internet desktop)
 
 - Only pip/npm mirrors used: `fastapi`, `uvicorn[standard]`, `pytest`,
