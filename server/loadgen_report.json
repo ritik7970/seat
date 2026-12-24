@@ -1,0 +1,63 @@
+{
+  "config": {
+    "base": "http://127.0.0.1:8000",
+    "event": 1,
+    "fans": 10000,
+    "sockets": 1000,
+    "ramp": 20.0,
+    "hold_ttl": 60.0,
+    "think_max": 0.3,
+    "seed": 42,
+    "db": "/tmp/seatdrop.db"
+  },
+  "elapsed_seconds": 20.21,
+  "throughput_rps": 221.2,
+  "counters": {
+    "purchases": 2000,
+    "hold_failed": 0,
+    "checkout_failed": 0,
+    "checkout_expired": 0,
+    "http_errors": 0,
+    "gave_up": 27,
+    "sold_out_lookups": 7973,
+    "refreshed": 1
+  },
+  "latency_ms": {
+    "hold": {
+      "n": 2472,
+      "mean": 14.46,
+      "p50": 9.61,
+      "p95": 40.4,
+      "p99": 53.23,
+      "max": 65.05
+    },
+    "checkout": {
+      "n": 2000,
+      "mean": 13.49,
+      "p50": 8.09,
+      "p95": 38.18,
+      "p99": 54.95,
+      "max": 74.94
+    }
+  },
+  "seatmap_after": {
+    "available": 0,
+    "held": 0,
+    "sold": 2000
+  },
+  "integrity": {
+    "double_sales": 0,
+    "sold_seats": 2000,
+    "sold_without_paid_order": 0,
+    "expired_holds_left": 0
+  },
+  "pass": true,
+  "bars": {
+    "zero_double_sales": true,
+    "all_2000_seats_sold_once": true,
+    "holds_released_on_time": true,
+    "hold_p99_under_100ms": true,
+    "checkout_p99_under_100ms": true,
+    "zero_http_errors": true
+  }
+}
